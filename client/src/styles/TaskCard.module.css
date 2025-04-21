@@ -1,0 +1,94 @@
+.taskCard {
+  background-color: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-left: 6px solid var(--color-accent);
+  padding: 1rem;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.01);
+  font-family: var(--font-main);
+  transition: transform 0.2s ease;
+}
+
+.taskCard:hover {
+  transform: scale(1.01);
+}
+
+.completed {
+  border-left-color: var(--color-warm);
+  background-color: #fff0ed;
+  opacity: 0.85;
+}
+
+.completed .taskTitle {
+  text-decoration: line-through;
+  color: var(--color-warm);
+}
+
+.completed .taskFooter {
+  font-weight: bold;
+  color: var(--color-warm);
+}
+
+.taskHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.taskTitle {
+  font-size: 1.3rem;
+  color: var(--color-primary);
+  margin: 0;
+  font-weight: 600;
+}
+
+.taskActions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+
+.deleteBtn {
+  background-color: var(--color-warm);
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-family: var(--font-main);
+  transition: background-color 0.2s ease;
+}
+
+.deleteBtn:hover {
+  background-color: #c46e6b;
+}
+
+.editLink {
+  background-color: var(--color-accent);
+  color: white;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  font-family: var(--font-main);
+  transition: background-color 0.2s ease;
+}
+
+.editLink:hover {
+  background-color: #cc7a24;
+}
+
+.taskDescription {
+  margin: 0.5rem 0 1rem;
+  color: #444;
+  line-height: 1.4;
+}
+
+.taskFooter {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #666;
+}

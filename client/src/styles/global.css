@@ -1,0 +1,20 @@
+:root {
+    --color-accent: #e08f2c;
+    --color-warm: #ea8d89;
+    --color-bg: #f5ebdf;
+    --color-primary: #223f5c;
+    --font-main: 'Poppins', sans-serif;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body, html, #root {
+    height: 100%;
+    width: 100%;
+    font-family: var(--font-main);
+    background-color: var(--color-bg);
+  }

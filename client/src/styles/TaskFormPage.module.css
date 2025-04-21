@@ -1,0 +1,63 @@
+:root {
+    --color-accent: #e08f2c;
+    --color-warm: #ea8d89;
+    --color-bg: #f5ebdf;
+    --color-primary: #223f5c;
+    --font-main: 'Poppins', sans-serif;
+  }
+/*
+  .bodyContainer {
+    background-color: var(--color-bg);
+  width: 100%;  
+}*/
+
+  .formContainer {
+    background-color: #fcd8ac;
+    padding: 1rem;
+    max-width: 600px;
+    margin: 2rem auto 1rem auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: var(--font-main);
+  }
+  
+  .form {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .input,
+  .textarea {
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+  }
+  
+  .textarea {
+    resize: vertical;
+  }
+  
+  .checkboxContainer {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .button {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .button:hover {
+    background-color: var(--color-accent);
+  }
+  

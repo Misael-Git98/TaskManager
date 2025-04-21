@@ -1,0 +1,65 @@
+:root {
+    --color-accent: #e08f2c;
+    --color-warm: #ea8d89;
+    --color-bg: #f5ebdf;
+    --color-primary: #223f5c;
+    --font-main: 'Poppins', sans-serif;
+  }
+  
+  .container {
+    max-width: 700px;
+    margin: 3rem auto;
+    background-color: #fcd8ac;
+    padding: 2rem;
+    margin-top: 2rem;
+    border-radius: 12px;
+    font-family: var(--font-main);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .title {
+    text-align: center;
+    color: var(--color-primary);
+    margin-bottom: 2rem;
+  }
+  
+  .noUsers,
+  .denied {
+    text-align: center;
+    color: var(--color-warm);
+    font-weight: bold;
+    font-size: 1.2rem;
+  }
+  
+  .userList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .userCard {
+    background-color: white;
+    border-left: 5px solid var(--color-accent);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .deleteButton {
+    background-color: var(--color-warm);
+    border: none;
+    color: white;
+    padding: 0.5rem 1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .deleteButton:hover {
+    background-color: #d16b68;
+  }
+  

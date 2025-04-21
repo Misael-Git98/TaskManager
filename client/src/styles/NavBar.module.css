@@ -1,0 +1,78 @@
+:root {
+    --color-accent: #e08f2c;
+    --color-warm: #ea8d89;
+    --color-bg: #f5ebdf;
+    --color-primary: #223f5c;
+    --font-main: 'Poppins', sans-serif;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body, html, #root {
+    height: 100%;
+    width: 100%;
+    font-family: var(--font-main);
+    background-color: var(--color-bg);
+  }
+  
+  .navbar {
+    display: flex;
+    margin-bottom: 1rem;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-primary);
+    padding: 1rem 2rem;
+    font-family: var(--font-main);
+    color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 1000;
+  }
+  
+  .navbar h1,
+  .navbar ul,
+  .navbar li {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+  }
+
+  .logo {
+    text-decoration: none;
+    color: white;
+  }
+
+  .logo h1 {
+    text-decoration: none;
+    color: var(--color-accent);
+    font-size: 1.5rem;
+  }
+  
+  .navLinks {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .navItem {
+    font-size: 1rem;
+  }
+  
+  .navLink {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .navLink:hover {
+    background-color: var(--color-accent);
+  }
+  

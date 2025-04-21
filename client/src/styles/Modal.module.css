@@ -1,0 +1,45 @@
+:root {
+    --color-accent: #e08f2c;
+    --color-warm: #ea8d89;
+    --color-bg: #f5ebdf;
+    --color-primary: #223f5c;
+    --font-main: 'Poppins', sans-serif;
+  }
+  
+  .modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+  }
+  
+  .modalContent {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    min-width: 250px;
+    font-family: var(--font-main);
+    color: var(--color-primary);
+    text-align: center;
+  }
+  
+  .modalContent p {
+    margin: 0;
+    font-size: 16px;
+    color: var(--color-primary);
+  }
+  
+  .modalContent p::before {
+    content: " ";
+    display: block;
+    margin-bottom: 8px;
+    border-bottom: 1px solid var(--color-primary);
+  }
+  

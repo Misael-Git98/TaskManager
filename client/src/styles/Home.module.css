@@ -1,0 +1,43 @@
+:root {
+    --color-accent: #e08f2c;
+    --color-warm: #ea8d89;
+    --color-bg: #f5ebdf;
+    --color-primary: #223f5c;
+    --font-main: 'Poppins', sans-serif;
+  }
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+    height: 100vh;
+    background-color: var(--color-bg);
+    font-family: var(--font-main);
+  }
+  
+  .textSection {
+    flex: 1;
+    padding-right: 2rem;
+    color: var(--color-primary);
+  }
+  
+  .textSection h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+  
+  .textSection h1 span {
+    color: var(--color-accent);
+  }
+  
+  .imageSection {
+    flex: 1;
+    text-align: center;
+  }
+  
+  .imageSection img {
+    max-width: 100%;
+    height: auto;
+  }
+  
