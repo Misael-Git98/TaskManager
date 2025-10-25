@@ -35,6 +35,11 @@ export const AuthProvider = ({ children }) => {
   const signin = async (user) => {
     try {
       const res = await loginRequest(user);
+
+      if (!res || !res.data) {
+        throw new Error("No se recibió una respuesta válida del servidor");
+      }//
+
       if (res.data.email === "adminprueba@gmail.com") {
         res.data.isAdmin = true;
       } else {
@@ -43,7 +48,14 @@ export const AuthProvider = ({ children }) => {
       setUser(res.data);
       setIsAuthenticated(true);
     } catch (error) {
+      console.error("Error en signin:", error.message);//
       setErrors(error.response.data);
+
+      if (error.response?.data) {
+        setErrors(error.response.data);
+      } else {
+        setErrors(["Error de conexión con el servidor"]);
+      }
     }
   };
 

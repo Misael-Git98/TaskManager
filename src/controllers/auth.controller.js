@@ -5,6 +5,8 @@ import jwt from "jsonwebtoken";
 import { TOKEN_SECRET } from "../config.js";
 
 export const register = async (req, res) => {
+  console.log("REQ.BODY:", req.body); // 💥 esto
+
   const { email, password, username } = req.body;
 
   try {
